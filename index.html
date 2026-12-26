@@ -2,47 +2,49 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Web</title>
-  <link rel="stylesheet" href="style.css?v=2">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Passachon Salangam | My Web</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
-  <nav class="menu">
-    <strong>My Web</strong>
-    <div>
-      <a href="#home">Home</a>
+  <header class="site-header">
+    <p class="logo">My Web</p>
+    <nav class="site-nav">
+      <a href="#profile">Home</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
       <a href="dashboard.html">Dashboard</a>
-    </div>
-  </nav>
-
-  <main>
-    <section class="profile" id="home">
-      <img src="images/profile.jpg" alt="Profile picture">
+    </nav>
+  </header>
+  <main class="container">
+    <section class="card profile-card" id="profile">
+      <img src="images/profile.jpg" alt="Profile picture"
+        width="120" height="120">
       <h1>Passachon Salangam</h1>
-      <p>3rd Year, Mathematics for Computer Science</p>
-      <p>Hi, my nickname is Muay. My hobbies are playing games, watching anime, and reading novels. My favorite food is Yum Mama, my favorite color is blue, my favorite animal is the cat, my favorite sport is basketball, and my favorite song is Shape of You by Ed Sheeran. See my work on <a href="https://github.com/s6704022612293-dot">GitHub</a></p>
+      <p class="role">3rd Year, Mathematics for Computer Science</p>
+      <p class="bio">Hi, my nickname is Muay. My hobbies are playing games, watching anime,
+        and reading novels. My favorite food is Yum Mama, my favorite color is blue,
+        my favorite animal is the cat, my favorite sport is basketball, and my favorite
+        song is Shape of You by Ed Sheeran. See my work on
+        <a href="https://github.com/s6704022612293-dot">GitHub</a>
+      </p>
       <a class="button" href="#contact">Contact Muay</a>
     </section>
-
-    <section class="announcement">
+    <section class="card notice" id="notice">
       <h2>Announcement</h2>
       <p>Welcome to my web page.</p>
     </section>
-
-    <section class="skills" id="skills">
+    <section class="card skills" id="skills">
       <h2>Skills</h2>
-      <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>Git</li>
+      <ul class="tag-list">
+        <li>HTML</li><li>CSS</li><li>Git</li>
       </ul>
     </section>
   </main>
-
-  <footer id="contact">
-    Contact me on <a href="https://github.com/s6704022612293-dot">GitHub</a> | © 2026 Passachon Salangam
-  </footer>
+  <footer class="site-footer" id="contact">
+    Contact me on GitHub | © 2026 Passachon Salangam</footer>
 </body>
 </html>
