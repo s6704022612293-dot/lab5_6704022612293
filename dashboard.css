@@ -1,49 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap');
+
 * { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Sarabun', Tahoma, sans-serif;
+  color: white;
+}
 
 .dashboard {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  grid-template-areas: "header" "nav" "main" "aside" "footer";
-  gap: 20px;
-  padding: 20px;
+  grid-template-areas: "header" "main";
 }
 
-header { grid-area: header; }
-nav    { grid-area: nav; }
-main   { grid-area: main; display: grid; gap: 20px; }
-aside  { grid-area: aside; }
-footer { grid-area: footer; }
+/* หัวข้อ */
+header { grid-area: header; padding: 24px 20px; text-align: center; border-bottom: 3px solid #FF3838; }
+nav, footer { display: none; }
 
-header, nav, aside, footer, .card {
-  background-color: white;
-  padding: 20px;
-  border-radius: 10px;
+#title { margin: 0; color: white; font-size: 32px; }
+
+main {
+  grid-area: main;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+.card {
+  background-color: #0D1A5C;
+  border: 3px solid #FF3838;
+  border-radius: 24px;
+  padding: 24px;
   text-align: center;
 }
 
-.card { box-shadow: 0 4px 8px #cccccc; }
-.card p { color: black; }
-#title { margin: 0; }
+.card h3 { margin: 0 0 20px; color: #FF3838; font-size: 26px; }
+
+.card .profile-img {
+  width: 170px;
+  height: 170px;
+  object-fit: cover;
+  margin: 0 auto 16px;
+  padding: 0;
+  border-radius: 50%;
+}
+
+.card p { margin: 0; color: white; }
 
 .bar {
-  background-color: royalblue;
+  background-color: #FF3838;
   color: white;
-  padding: 8px;
-  margin-bottom: 10px;
-  border-radius: 5px;
+  font-weight: bold;
+  padding: 10px;
+  margin-bottom: 18px;
+  border-radius: 10px;
 }
+
+/* รายวิชา และ กิจกรรม */
+.card:nth-child(n+3) { font-size: 22px; font-weight: bold; }
 
 @media (min-width: 768px) {
-  .dashboard {
-    grid-template-columns: 200px minmax(0, 1fr);
-    grid-template-areas:
-      "header header"
-      "nav    main"
-      "nav    aside"
-      "footer footer";
-  }
-}
-
-@media (max-width: 600px) {
-  #title { font-size: 26px; }
+  main { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
