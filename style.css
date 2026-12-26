@@ -1,46 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap');
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
 body {
-  font-family: Tahoma, sans-serif;
-  text-align: left;
-  background-color: #050E3C;
+  margin: 0;
+  font-family: 'Sarabun', Tahoma, sans-serif;
+  font-size: 19px;
+  line-height: 1.6;
+  color: white;
+  background-color: #070E3D;
 }
 
-h1 {
-  text-align: center;
-  font-size: 40px;
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 30px 28px 19px;
+  border-bottom: 3px solid #FF3838;
+}
+.menu strong { font-size: 29px; }
+.menu div { display: flex; flex-wrap: wrap; gap: 19px; }
+.menu a { color: white; text-decoration: none; }
+
+main {
+  max-width: 768px;
+  margin: 0 auto;
+  padding: 48px 20px 30px;
+}
+section {
+  margin-bottom: 30px;
+  padding: 29px;
+  border: 2px solid #FF3838;
+  border-radius: 19px;
+  background-color: #0D1A5C;
 }
 
-#title {
-  color: #FF3838;
-}
-
-p {
-  font-size: 20px;
-  color: #ffffff;
-}
-
-.name {
-  font-size: 30px;
-}
-
-img {
-  display: block;
-  margin: 20px auto;
-  width: 30%;
-  padding: 10px;
+.profile { text-align: center; }
+.profile img {
+  width: 144px;
+  height: 144px;
+  object-fit: cover;
   border: 5px solid #FF3838;
-  border-radius: 20%;
-  box-shadow: 0px 0px 10px #FF3838;
-  background-color: #050E3C;
-  transition: 0.3s;
+  border-radius: 50%;
+  box-shadow: 0 0 16px #FF3838;
+}
+.profile h1 { margin: 26px 0 20px; font-size: 38px; color: #FF3838; }
+.profile a { color: #FF8A8A; }
+.profile .button {
+  display: inline-block;
+  padding: 12px 29px;
+  border-radius: 9px;
+  background-color: #FF3838;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
 }
 
-img:hover {
-  border-color: yellow;
-  transform: scale(1.1);
+.announcement {
+  background-color: #FFE0B2;
+  color: #070E3D;
+  border: 2px dashed #E65100;
+}
+h2 { font-size: 29px; }
+
+.skills ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 20px;
+  padding: 0;
+  list-style: none;
+}
+.skills li {
+  padding: 5px 19px;
+  border: 1px solid #FF3838;
+  border-radius: 30px;
 }
 
-@media (max-width: 600px) {
-  img {
-    width: 60%;
-  }
-}
+footer { padding: 30px 20px; text-align: center; }
+footer a { color: white; text-decoration: none; }
